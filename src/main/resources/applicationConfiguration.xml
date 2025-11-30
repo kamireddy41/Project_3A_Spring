@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation=" http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<bean id="emp1" class="com.telusko.beans.Employee">
+<constructor-arg value="101"/>
+<constructor-arg value="Kushal"/>
+<constructor-arg value="85400"/>
+<constructor-arg value="Kolkatta"/>
+
+</bean>
+
+<bean id="emp2" class="com.telusko.beans.Employee">
+<constructor-arg index="3" value="Pune"/>
+<constructor-arg index="2" value="454545"/>
+<constructor-arg index="0" value="102"/>
+<constructor-arg index="1" value="Paras"/>
+
+</bean>
+
+<bean id="emp3" class="com.telusko.beans.Employee">
+<constructor-arg name="addr" value="Bengaluru"/>
+<constructor-arg name="salary" value="454545"/>
+<constructor-arg name="id" value="103"/>
+<constructor-arg name="name" value="Shweta"/>
+
+</bean>
+
+</beans>
